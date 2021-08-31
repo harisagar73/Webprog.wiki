@@ -58,6 +58,31 @@ creating sample web page
 ![](https://github.com/harisagar73/Webprog/blob/main/web%20programming/WEBICP1/Picture18.png)
 
 
+Please find below for fork,branch,pull request operations
+
+![](https://github.com/harisagar73/Webprog/blob/main/web%20programming/WEBICP1/Picture20.png)
+
+![](https://github.com/harisagar73/Webprog/blob/main/web%20programming/WEBICP1/Picture21.png)
+
+![](https://github.com/harisagar73/Webprog/blob/main/web%20programming/WEBICP1/Picture22.png)
+
+![](https://github.com/harisagar73/Webprog/blob/main/web%20programming/WEBICP1/Picture24.png)
+
+![](https://github.com/harisagar73/Webprog/blob/main/web%20programming/WEBICP1/Picture25.png)
+
+![](https://github.com/harisagar73/Webprog/blob/main/web%20programming/WEBICP1/Picture26.png)
+
+![](https://github.com/harisagar73/Webprog/blob/main/web%20programming/WEBICP1/Picture27.png)
+
+![](https://github.com/harisagar73/Webprog/blob/main/web%20programming/WEBICP1/Picture28.png)
+
+Issue
+
+![](https://github.com/harisagar73/Webprog/blob/main/web%20programming/WEBICP1/Picture29.png)
+
+
+
+
 
 
 
